@@ -1,0 +1,45 @@
+/* Global reset & base styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary:    #d02d2e;   /* Redfin red */
+  --primary-dk: #a81f20;
+  --bg:         #f7f7f7;
+  --surface:    #ffffff;
+  --border:     #e0e0e0;
+  --text:       #1a1a1a;
+  --text-muted: #666666;
+  --shadow:     0 2px 8px rgba(0,0,0,0.10);
+  --radius:     8px;
+  --font:       'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Leaflet z-index fix */
+.leaflet-container {
+  z-index: 1;
+}

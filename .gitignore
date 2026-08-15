@@ -1,0 +1,60 @@
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.snap
+
+# Python cache (for generator scripts)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.npm
+*.tgz
+
+# IDEs
+.idea/
+*.iml
+*.iws
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker volumes
+postgres_data/
+
+# JMeter results
+*.jtl
+*.csv.bak
+.jmeter/*.csv
+
+# Model weights / large data (kept in repo only as CSV seed)
+*.pt
+*.bin
+*.h5
+*.pkl
+
+# OS
+*.DS_Store
+desktop.ini
